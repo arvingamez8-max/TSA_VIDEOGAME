@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cln6nekngl540"]
+
+[ext_resource type="Script" uid="uid://d1cnsldi1pco" path="res://scenes/node_2d.gd" id="1_v5lvt"]
+
+[node name="wire_puzzle1_1" type="Node2D" unique_id=576654728]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=837803606]
+
+[node name="Node2D" type="Node2D" parent="CanvasLayer" unique_id=856909177]
+script = ExtResource("1_v5lvt")
