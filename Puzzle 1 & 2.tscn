@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://cofo2t1ytq6f6"]
+
+[node name="Control" type="Control" unique_id=1263081804]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="canvas" type="CanvasLayer" parent="." unique_id=1773605489]
+
+[node name="bg" type="ColorRect" parent="canvas" unique_id=165640663]
+offset_top = 481.0
+offset_right = 1154.0
+offset_bottom = 651.0
+color = Color(0.043018706, 0.05892113, 0.06980737, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="canvas" unique_id=1565130838]
+offset_left = 14.0
+offset_top = 484.0
+offset_right = 579.0
+offset_bottom = 642.0
+theme_override_font_sizes/normal_font_size = 32
+text = "Speaker Name"
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="canvas" unique_id=732510944]
+offset_left = 16.0
+offset_top = 536.0
+offset_right = 581.0
+offset_bottom = 694.0
+theme_override_font_sizes/normal_font_size = 26
+text = "Dialogue Textitos..."
+
+[node name="continue" type="Button" parent="canvas" unique_id=1097429075]
+offset_left = 932.0
+offset_top = 572.0
+offset_right = 1133.0
+offset_bottom = 637.0
+theme_override_font_sizes/font_size = 25
+text = "Continue"
